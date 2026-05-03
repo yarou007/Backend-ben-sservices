@@ -1,0 +1,33 @@
+@BensServices.Api_HostAddress = http://localhost:5236
+
+GET {{BensServices.Api_HostAddress}}/api/requests
+Accept: application/json
+
+###
+
+POST {{BensServices.Api_HostAddress}}/api/requests
+Content-Type: application/json
+
+{
+  "serviceType": "Plumbing",
+  "title": "Fix bathroom faucet",
+  "urgency": "Emergency",
+  "customerName": "Sami Zahra",
+  "customerEmail": "sami@example.com",
+  "customerPhone": "+216-22-123-456",
+  "location": "Rue Pasteur",
+  "city": "Tunis",
+  "zip": "1002",
+  "source": "web",
+  "notes": "Handle is loose."
+}
+
+###
+
+GET {{BensServices.Api_HostAddress}}/api/providers
+Accept: application/json
+
+###
+
+GET {{BensServices.Api_HostAddress}}/api/providers/PROV-0001/jobs
+Accept: application/json
